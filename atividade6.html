@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checar Categoria de Habilitação</title>
+</head>
+<body>
+    <h1>Checar Categoria de Habilitação</h1>
+    <button onclick="checarCategoria()">Checar Categoria</button>
+    <div id="resultado"></div>
+
+    <script>
+        function checarCategoria(){
+            let categoria = prompt("Digite a letra da sua categoria da sua habilitação").toUpperCase();
+            let nome = prompt("Digite seu nome: ")
+
+
+            let tipoVeiculo = "";
+
+            switch(categoria){
+                case "A" : 
+                    tipoVeiculo = "Motocicletas";
+                    break;
+                case "B" : 
+                    tipoVeiculo = "Automóveis, Caminhonetas e Veículos de carga com até 3.500kg";
+                    break;
+                case "C" : 
+                    tipoVeiculo = "Veículos de Carga com Mais de 3.500kg";
+                    break;
+                case "D" : 
+                    tipoVeiculo = "Veículos de Transporte de Passageiros com mais de 8 lugares";
+                    break;
+                case "E" : 
+                    tipoVeiculo = "Veículos com Combinação de Veículos";
+                    break;
+                default: 
+                    tipoVeiculo= "Categoria Inválida";
+                    break;
+            }
+
+            if(tipoVeiculo == "Categoria Inválida"){
+                document.getElementById("resultado").innerHTML = `${tipoVeiculo}`
+            }else{document.getElementById("resultado").innerHTML = `${nome}, você pode dirigir: ${tipoVeiculo}`
+        }
+    }
+        
+    </script>
+    
+</body>
+</html>

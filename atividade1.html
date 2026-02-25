@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 1 - Operações</title>
+</head>
+<body>
+    <h1>Operaciones</h1>
+    <button onclick="calcular()">Clique para calcular</button>
+    <div id="resultados"></div>
+    <script>
+        function calcular(){
+            let n1 = parseFloat(prompt("Digite o seu primeiro numero"))
+            let n2 = parseFloat(prompt("Digite o seu segundo numero"))
+            
+            let soma = n1 + n2
+            let subtracao  = n1 - n2
+            let multiplicacao = n1 * n2
+            let divisao = n1 / n2
+            let porcentagem = soma * 0.25
+            let media = (n1 + n1)
+            let quadrado = soma * soma;
+            
+            let raizQuadrada = Math.sqrt(soma);
+
+        document.getElementById('resultados').innerHTML = `
+            <p>Soma: ${soma}</p>
+            <p>Subtracao: ${subtracao}</p>
+            <p>Multiplicacao: ${multiplicacao}</p>
+            <p>Divisao: {divisao}</p>
+            <p>25% da Soma: ${porcentagem}</p>
+            <p>Média: ${media}</p>
+            <p>Quadrado: ${quadrado}</p>
+            <p>Raiz Quadrada da Soma: ${raizQuadrada}</p>`
+
+
+        }
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversão De Temperaturas</title>
+</head>
+<body>
+    <h1>Conversor De Temperatura</h1>
+    <button onclick="converterCparaF()">
+        Celsius Para Fahrenheit
+    </button>
+    
+    <button onclick="converterFparaC()">
+        Fahrenheit Para Celsius
+    </button>
+
+    <div id="resultados"></div>
+
+
+    <script>
+        function converterCparaF(){
+            let celsius = parseFloat(prompt("Digite a temperatura em Celsius: "))
+            let temperatura = (celsius * 1.8) + 32
+            document.getElementById('resultados').innerHTML = `${celsius} graus celsius, equivalem á ${temperatura.toFixed(2)} graus fahrenheit`
+        }
+        function converterFparaC(){
+            let fahre = parseFloat(prompt("Digite a temperatura em fahrenheit: "))
+            let temperatura = (fahre -32) / 1.8
+            document.getElementById('resultados').innerHTML = `${fahre} graus fahrenheit equivalem a ${temperatura.toFixed(2)} graus celsius `
+        }
+
+    </script>
+    
+</body>
+</html>
